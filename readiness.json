@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-17",
-  "score": 50,
-  "trainingReadiness": null,
-  "bodyBattery": null,
+  "date": "2026-12-18",
+  "score": 76,
+  "trainingReadiness": 86,
+  "bodyBattery": 67,
   "cardio": {
     "weekTennisMin": 0,
     "weekTennisCount": 0,
@@ -17,7 +17,9 @@
     "acwr": 0.0,
     "statusCode": 1
   },
-  "source": "default (no data found yet today)",
-  "detail": {},
-  "updatedUTC": "2026-12-17T17:16:52.533171Z"
+  "source": "Training Readiness + Body Battery",
+  "detail": {
+    "sleepScore": 93
+  },
+  "updatedUTC": "2026-12-18T16:52:17.316285Z"
 }
