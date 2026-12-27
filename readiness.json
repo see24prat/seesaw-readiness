@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-26",
-  "score": 50,
-  "trainingReadiness": null,
-  "bodyBattery": null,
+  "date": "2026-12-27",
+  "score": 72,
+  "trainingReadiness": 84,
+  "bodyBattery": 60,
   "cardio": {
     "weekTennisMin": 0,
     "weekTennisCount": 0,
@@ -11,8 +11,13 @@
     "recent": [],
     "loadFlag": "low"
   },
-  "load": {},
-  "source": "default (no data found yet today)",
+  "load": {
+    "acute": 0,
+    "chronic": 176,
+    "acwr": 0.0,
+    "statusCode": 1
+  },
+  "source": "Training Readiness + Body Battery",
   "detail": {},
-  "updatedUTC": "2026-12-26T16:56:06.025822Z"
+  "updatedUTC": "2026-12-27T17:27:49.840370Z"
 }
